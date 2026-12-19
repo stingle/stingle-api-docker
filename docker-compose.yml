@@ -27,10 +27,10 @@ services:
       MYSQL_DATABASE: 'stingle_api'
   memcached:
     restart: always
-    image: memcached:1.6.45
+    image: memcached:1.6.47
   phpmyadmin:
     restart: always
-    image: phpmyadmin:5.2.3-apache
+    image: phpmyadmin:5.2.3-apache@sha256:71ef851deb993e6afa458affe78990e7326cd5fdd5fae2d283121a0d5d26fc65
     links:
       - mysql-server
     ports:
